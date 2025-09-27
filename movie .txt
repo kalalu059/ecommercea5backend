@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Styled Page</title>
+    <style>
+        /* CSS styles are embedded here */
+        body {
+  
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My Styled Webpage!</h1>
+        <p>This is a simple example of an HTML document with <span class="highlight">embedded CSS</span>.</p>
+        <p>The CSS styles are defined within the `&lt;style&gt;` tags in the `&lt;head&gt;` section of this HTML file.</p>
+        <p>You can observe how the background color, text color, font, and heading styles are applied using these CSS rules.</p>
+    </div>
+</body>
+</html>
